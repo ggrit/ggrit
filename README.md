@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+**Cybersecurity | Offensive Security | Penetration Testing**
+
+I'm passionate about technology, cybersecurity and understanding how systems work and can be exploited.
+
+Interested in network security, web application security, Active Directory and penetration testing.
+
+---
+
+*Always learning. Always exploring.*
+
 <!--
 **ggrit/ggrit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
